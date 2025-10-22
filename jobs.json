@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Frontend Intern",
+        "location": "Casablanca",
+        "skillsRequired": ["React", "JS", "Git"],
+        "jdSnippet": "We build UI with React and Git workflows."
+    },
+    {
+        "title": "Backend Developer",
+        "location": "Rabat",
+        "skillsRequired": ["Java", "Spring", "SQL"],
+        "jdSnippet": "Develop robust backend services using Java Spring framework and database management."
+    },
+    {
+        "title": "Full Stack Engineer",
+        "location": "Casablanca",
+        "skillsRequired": ["Python", "Django", "PostgreSQL", "React"],
+        "jdSnippet": "Build end-to-end web applications using Python Django backend and React frontend."
+    }
+]

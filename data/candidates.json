@@ -1,0 +1,68 @@
+[
+  {
+    "firstName": "Amina",
+    "lastName": "El Idrissi",
+    "email": "amina@example.com",
+    "location": "Casablanca",
+    "experienceYears": 1,
+    "skills": ["React", "JS", "HTML"],
+    "availabilityDate": "2025-10-01",
+    "stage": "SOURCED",
+    "notes": "Portfolio..."
+  },
+  {
+    "firstName": "Khadija",
+    "lastName": "Alami",
+    "email": "khadija@example.com",
+    "location": "Casablanca",
+    "experienceYears": 2,
+    "skills": ["React", "Angular", "CSS"],
+    "availabilityDate": "2025-10-15",
+    "stage": "OFFER_SENT",
+    "notes": "Frontend with React"
+  },
+  {
+    "firstName": "Omar",
+    "lastName": "Tazi",
+    "email": "omar.tazi@example.com",
+    "location": "Casablanca",
+    "experienceYears": 0,
+    "skills": ["React", "Node.js"],
+    "availabilityDate": "2025-10-20",
+    "stage": "APPLIED",
+    "notes": "Junior React dev"
+  },
+  {
+    "firstName": "Yasmine",
+    "lastName": "Bouhlal",
+    "email": "yasmine@example.com",
+    "location": "Casablanca",
+    "experienceYears": 1,
+    "skills": ["React", "TypeScript"],
+    "availabilityDate": "2025-10-05",
+    "stage": "SOURCED",
+    "notes": "Worked on React projects"
+  },
+  {
+    "firstName": "Hassan",
+    "lastName": "Ouardi",
+    "email": "hassan@example.com",
+    "location": "Casablanca",
+    "experienceYears": 2,
+    "skills": ["React", "Redux", "Git"],
+    "availabilityDate": "2025-10-25",
+    "stage": "INTERVIEWED",
+    "notes": "Strong React knowledge"
+  },
+  {
+    "firstName": "Sara",
+    "lastName": "Mansouri",
+    "email": "sara@example.com",
+    "location": "Casablanca",
+    "experienceYears": 1,
+    "skills": ["React", "JS", "Tailwind"],
+    "availabilityDate": "2025-10-10",
+    "stage": "APPLIED",
+    "notes": "Good React + UI skills"
+  }
+]
